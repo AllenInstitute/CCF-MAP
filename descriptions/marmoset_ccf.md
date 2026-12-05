@@ -13,6 +13,16 @@ The atlas also contains a supplementary set of parcellations derived from the AF
 | RIKEN25 template                | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/hmba-adult-marmoset-mri-template/2025/template_70.nii.gz      |
 | HOMBA BG Annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-marmoset-homba-annotation/2025/annotations_compressed_70.nii.gz                               |
 
+#### API access
+
+This atlas can be programmatically accessed using the [BrainGlobe atlas API](https://brainglobe.info/documentation/brainglobe-atlasapi/index.html)
+
+```
+from brainglobe_atlasapi import BrainGlobeAtlas
+
+atlas = BrainGlobeAtlas("hmba-adult-marmoset-homba-atlas", remote="s3://allen-atlas-assets")
+```
+
 #### Related notebooks
 
 - [Getting started](../notebooks/getting_started.ipynb) - Overview of atlases and file organization

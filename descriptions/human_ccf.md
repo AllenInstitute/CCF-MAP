@@ -16,6 +16,18 @@ The AHRAv2 whole brain atlas is split into two sets, gyral and Brodmann. The ann
 | Gyral annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-human-ahrav2gyral-annotation/2025/annotations_compressed_500.nii.gz                               |
 | Brodmann annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-human-ahrav2brodmann-annotation/2025/annotations_compressed_500.nii.gz                               |
 
+#### API access
+
+This atlas can be programmatically accessed using the [BrainGlobe atlas API](https://brainglobe.info/documentation/brainglobe-atlasapi/index.html)
+
+```
+from brainglobe_atlasapi import BrainGlobeAtlas
+
+atlas = BrainGlobeAtlas("hmba-adult-human-ahrav2brodmann-atlas", remote="s3://allen-atlas-assets")
+atlas = BrainGlobeAtlas("hmba-adult-human-ahrav2gyral-atlas", remote="s3://allen-atlas-assets")
+
+```
+
 #### Related notebooks
 
 - [Getting started](../notebooks/getting_started.ipynb) - Overview of atlases and file organization

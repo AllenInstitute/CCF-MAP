@@ -10,6 +10,17 @@ This three-dimensional brain reference atlas for macaque basal ganglia was creat
 | Mac25 Cyno template           | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/hmba-adult-cynomolgusmacaque-mri-template/2026/template_160.nii.gz      |
 | HOMBA BG Annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-cynomolgusmacaque-homba-annotation/2026/annotations_compressed_160.nii.gz                               |
 
+#### API access
+
+This atlas can be programmatically accessed using the [BrainGlobe atlas API](https://brainglobe.info/documentation/brainglobe-atlasapi/index.html)
+
+```
+from brainglobe_atlasapi import BrainGlobeAtlas
+
+atlas = BrainGlobeAtlas("hmba-adult-cynomolgusmacaque-homba-atlas", remote="s3://allen-atlas-assets")
+```
+
+
 #### Related notebooks
 
 - [Getting started](../notebooks/getting_started.ipynb) - Overview of atlases and file organization

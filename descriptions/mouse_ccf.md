@@ -10,6 +10,16 @@ Allen Mouse Brain Common Coordinate Framework (CCFv3, Wang et al, 2020) is a 3D 
 | CCFv3 template                  | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/allen-adult-mouse-stpt-template/2020/template_10.nii.gz      |
 | Annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/allen-adult-mouse-stereotaxic-annotation/2020/annotations_compressed_10.nii.gz                              |
 
+#### API access
+
+This atlas can be programmatically accessed using the [BrainGlobe atlas API](https://brainglobe.info/documentation/brainglobe-atlasapi/index.html)
+
+```
+from brainglobe_atlasapi import BrainGlobeAtlas
+
+atlas = BrainGlobeAtlas("allen-adult-mouse-ccf-atlas", remote="s3://allen-atlas-assets", resolution=10)
+```
+
 #### Related notebooks
 
 - [Getting started](../notebooks/getting_started.ipynb) - Overview of atlases and file organization

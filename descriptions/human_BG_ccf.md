@@ -13,6 +13,16 @@ The following atlas visualization also contains harmonized subcortical annotatio
 | HCP template                    | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/hmba-adult-human-hcp-template/2025/template_700.nii.gz      |
 | Annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-human-hombabg-annotation/2025/annotations_compressed_700.nii.gz                               |
 
+#### API access
+
+This atlas can be programmatically accessed using the [BrainGlobe atlas API](https://brainglobe.info/documentation/brainglobe-atlasapi/index.html)
+
+```
+from brainglobe_atlasapi import BrainGlobeAtlas
+
+atlas = BrainGlobeAtlas("hmba-adult-human-homba-atlas", remote="s3://allen-atlas-assets")
+```
+
 #### Related notebooks
 
 - [Getting started](../notebooks/getting_started.ipynb) - Overview of atlases and file organization

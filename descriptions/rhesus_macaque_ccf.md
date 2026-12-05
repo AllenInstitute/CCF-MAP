@@ -16,6 +16,16 @@ The atlas also contains a supplementary set of parcellations derived from the AF
 | Mac25 Rhesus template           | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/templates/hmba-adult-rhesusmacaque-mri-template/2025/template_160.nii.gz      |
 | Annotation                      | https://allen-atlas-assets.s3.us-west-2.amazonaws.com/annotation-sets/hmba-adult-rhesusmacaque-homba-annotation/2025/annotations_compressed_160.nii.gz                               |
 
+#### API access
+
+This atlas can be programmatically accessed using the [BrainGlobe atlas API](https://brainglobe.info/documentation/brainglobe-atlasapi/index.html)
+
+```
+from brainglobe_atlasapi import BrainGlobeAtlas
+
+atlas = BrainGlobeAtlas("hmba-adult-rhesusmacaque-homba-atlas", remote="s3://allen-atlas-assets")
+```
+
 #### Related notebooks
 
 - [Getting started](../notebooks/getting_started.ipynb) - Overview of atlases and file organization
